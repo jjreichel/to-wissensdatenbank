@@ -4,46 +4,46 @@ Gesammeltes Segler-Wissen aus den Trans-Ocean WhatsApp-Gruppen — aufbereitet a
 
 🌐 **Online:** https://jjreichel.github.io/to-wissensdatenbank/
 
-**Version 3.0** · 3.045 Einträge · 15 Themen · ausgewertet August 2025 bis September 2026
+**Version 4.0** · 3.238 Einträge · 15 Themen · ausgewertet August 2025 bis Dezember 2026
 
 ---
 
 ## Inhalt
 
-**Technik an Bord** — 1.581 Einträge
+**Technik an Bord** — 1.680 Einträge
 
 | Thema | Inhalt | Einträge |
 |-------|--------|---------:|
-| Elektrik | Batterien, LiFePO4, Solar, Windgeneratoren, Victron, AIS/VHF, Blitzschutz | 432 |
-| Motorentechnik | Dieselmotoren, Kraftstoff, Filter, Turbo, Propeller, Wellenanlage | 370 |
-| Mechanik | Werften, Antifouling, Dichtungen, Dinghy, Rigg, Anker | 308 |
-| Satellit | Starlink, Iridium, Garmin inReach, SIM-Karten, Router | 221 |
-| Wassersysteme | Watermaker, Tanks, Boiler, Pumpen, Sanitär | 182 |
-| Funk | VHF, SSB/HF, DSC, MMSI, Antennen, Funkzeugnisse | 68 |
+| Elektrik | Batterien, LiFePO4, Solar, Windgeneratoren, Victron, AIS/VHF, Blitzschutz | 457 |
+| Motorentechnik | Dieselmotoren, Kraftstoff, Filter, Turbo, Propeller, Wellenanlage | 393 |
+| Mechanik | Werften, Antifouling, Dichtungen, Dinghy, Rigg, Anker | 323 |
+| Satellit | Starlink, Iridium, Garmin inReach, SIM-Karten, Router | 240 |
+| Wassersysteme | Watermaker, Tanks, Boiler, Pumpen, Sanitär | 191 |
+| Funk | VHF, SSB/HF, DSC, MMSI, Antennen, Funkzeugnisse | 76 |
 
-**Reviere** — 749 Einträge
-
-| Thema | Inhalt | Einträge |
-|-------|--------|---------:|
-| Mittelmeer | Häfen, Winterlager, Einklarieren, Bürokratie, lokale Adressen | 350 |
-| Karibik | Einklarierung, Inseln, Werften, Hurricane-Holes | 151 |
-| Atlantik | Überquerungsrouten, ARC, Kanaren, Kapverden | 91 |
-| Navigation | Seekarten, Plotter, OpenCPN, Navionics, Tablets | 81 |
-| Wetter | GRIB, PredictWind, Windy, Routing, Hurricane-Saison | 76 |
-
-**Sicherheit** — 342 Einträge
+**Reviere** — 802 Einträge
 
 | Thema | Inhalt | Einträge |
 |-------|--------|---------:|
-| Sicherheit | Rettungswesten, MOB, EPIRB, Brandschutz, Orca, Piraterie | 160 |
-| Versicherungen | Yacht-, Kasko- und Krankenversicherung für Langfahrt | 182 |
+| Mittelmeer | Häfen, Winterlager, Einklarieren, Bürokratie, lokale Adressen | 373 |
+| Karibik | Einklarierung, Inseln, Werften, Hurricane-Holes | 165 |
+| Atlantik | Überquerungsrouten, ARC, Kanaren, Kapverden | 100 |
+| Navigation | Seekarten, Plotter, OpenCPN, Navionics, Tablets | 85 |
+| Wetter | GRIB, PredictWind, Windy, Routing, Hurricane-Saison | 79 |
 
-**Weiteres** — 373 Einträge
+**Sicherheit** — 362 Einträge
 
 | Thema | Inhalt | Einträge |
 |-------|--------|---------:|
-| Lossegler | Community, Treffen, Yachtkauf, Langfahrt-Alltag, Azoren, Biskaya | 122 |
-| Diverses | Orcas, Angeln, Tauchen, 3D-Druck, Rotes Meer, Bordelektronik | 251 |
+| Sicherheit | Rettungswesten, MOB, EPIRB, Brandschutz, Orca, Piraterie | 167 |
+| Versicherungen | Yacht-, Kasko- und Krankenversicherung für Langfahrt | 195 |
+
+**Weiteres** — 394 Einträge
+
+| Thema | Inhalt | Einträge |
+|-------|--------|---------:|
+| Lossegler | Community, Treffen, Yachtkauf, Langfahrt-Alltag, Azoren, Biskaya | 124 |
+| Diverses | Orcas, Angeln, Tauchen, 3D-Druck, Rotes Meer, Bordelektronik | 270 |
 
 ## Features
 
@@ -60,7 +60,8 @@ Die **Hauptversion** steht für den Stand der Sammlung, die **Nebenversion** fü
 
 | Version | Stand | Inhalt |
 |---------|-------|--------|
-| **3.0** | September 2026 | Auswertung bis September 2026, 335 neue und 8 aktualisierte Einträge, Bestand 3.045 |
+| **4.0** | Dezember 2026 | Auswertung bis Dezember 2026, 193 neue und 37 aktualisierte Einträge, Bestand 3.238 |
+| 3.0 | September 2026 | Auswertung bis September 2026, 335 neue und 8 aktualisierte Einträge, Bestand 3.045 |
 | 2.4 | August 2026 | Phase 4 · Frageoberfläche über der Sammlung, ohne Sprachmodell |
 | 2.3 | August 2026 | Phase 3 · Aktualität lösen — zeitkritische Einträge gekennzeichnet, Verfallslogik, Korrektur-Kanal |
 | 2.2 | August 2026 | Phase 2 · Transparenz herstellen — Methodik-Seite, gemessene Quellgruppen-Matrix, Belegdichte, Quellgruppe und Fundzeitraum für 834 Einträge, Sicherheitshinweise |
@@ -68,11 +69,11 @@ Die **Hauptversion** steht für den Stand der Sammlung, die **Nebenversion** fü
 | 2.0 | August 2026 | Auswertung bis August 2026, Bestand auf 2.712 Einträge erweitert |
 | 1.0 | April 2026 | Erste Fassung mit 1.629 Einträgen |
 
-Geplant ist 3.1 für die Governance-Entscheidung der Phase 4. Der vollständige Verlauf steht im [Changelog](CHANGELOG.md) und ist in der Oberfläche über die Versionsanzeige abrufbar.
+Geplant ist 4.1 für die Governance-Entscheidung der Phase 4. Der vollständige Verlauf steht im [Changelog](CHANGELOG.md) und ist in der Oberfläche über die Versionsanzeige abrufbar.
 
 ## Quelle
 
-Aus Trans-Ocean WhatsApp-Gruppen extrahiertes Wissen. Ausgewertet: August 2025 bis September 2026.
+Aus Trans-Ocean WhatsApp-Gruppen extrahiertes Wissen. Ausgewertet: August 2025 bis Dezember 2026.
 
 Veröffentlicht wird ausschließlich verdichtetes Sachwissen — keine Chatverläufe, keine Zitate, keine Urheber, kein Personenbezug. Welche Gruppen ausgewertet werden und welche **dauerhaft ausgeschlossen** sind (u. a. Frauen-, Kinder- und Medizingruppen), steht verbindlich in den **[Grundsätzen](GRUNDSAETZE.md)**.
 

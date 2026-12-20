@@ -4,6 +4,18 @@ Dokumentiert Löschungen, Anonymisierungen und Änderungen an den [Grundsätzen]
 
 ---
 
+## Version 4.0 · 20. Dezember 2026
+
+**Auswertung bis Dezember 2026.** Die zugelassenen Quellgruppen wurden für den Zeitraum vom 27. September bis 19. Dezember 2026 ausgewertet, 4.156 Textnachrichten aus 27 Gruppen. Ergebnis: **193 neue und 37 aktualisierte Einträge**, der Bestand wächst von 3.045 auf **3.238**.
+
+Schwerpunkte: Starlink Personal Maritime (Kosten, Zugang, Abschaltwelle Ende Oktober), lokale SIM-Karten statt Starlink, Winterlager und Überwintern vor Anker im Mittelmeer, Kapverden und Westafrika vor der Überquerung, Feuerlöscher und Lehren aus Bordbränden, Rückzug der Versicherer aus weltweiter Deckung, Dieselheizungen, 3D-Druck an Bord.
+
+Aktualisiert wurden u. a. Intermar-Netz und SSB, Starlink-Tarife und 5-/60-Tage-Regel, Autoterm und China-Heizungen, Einklarierungshäfen auf Grenada (Prickly Bay, Einzelbericht) sowie Versicherer-Erfahrungen.
+
+**Herkunft außerhalb TO:** Der Malta-Abschnitt im Kapitel Mittelmeer, seit 3.0 vorhanden, war bisher nicht als außerhalb TO gekennzeichnet. Er trägt die Markierung jetzt, ebenso ein neuer Malta-Abschnitt und einzelne Einträge aus externen Gruppen in Motorentechnik, Wassersysteme, Atlantik und Navigation.
+
+**Bewusst nicht übernommen:** Ausgeschlossene Gruppen (Medizin, Nothilfe, Familie, private Chats, Klönschnack, Marktplatz, Treffen) wurden nicht gelesen, ebenso Gruppen außerhalb Trans-Ocean ohne Opt-in, darunter Sail Indonesia und die Monastir-Gruppen. In den ausgewerteten Gruppen blieben Gesundheitsthemen, Verkaufsangebote und wiedererkennbare Einzelfälle außen vor; ein geschilderter Bordbrand ist nur mit seinen allgemeinen Lehren aufgenommen.
+
 ## Version 3.0 · 26. September 2026
 
 **Auswertung bis September 2026.** Die zugelassenen Quellgruppen wurden für den Zeitraum vom 7. August bis 26. September 2026 ausgewertet, rund 4.000 neue Nachrichten aus 25 Gruppen. Ergebnis: **335 neue und 8 aktualisierte Einträge**, der Bestand wächst von 2.712 auf **3.045**.
